@@ -1,4 +1,4 @@
-# Feliz is your Digital Assistant
+# Feliz -Your favourite Digital Assistant
 
 You can download Feliz Application from Playstore
 
