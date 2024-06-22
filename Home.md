@@ -1,1 +1,2 @@
-Welcome to the Feliz wiki!
+**Feliz is your Digital Assistant **
+***
