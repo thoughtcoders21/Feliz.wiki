@@ -17,6 +17,7 @@ You can download Feliz Application from Playstore
 * Notification on specific time (Calendar Events)
 * Hamburger Menu Implementation
 * Generic Reminder for Global Events
+* Application Auto updates
 
 
 
