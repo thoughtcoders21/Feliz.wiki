@@ -20,4 +20,12 @@ You can download Feliz Application from Playstore
 * Application Auto updates
 
 
+## V1.0.2
+* Fixed Send Greetings crash
+* Implemented notification screen
+* Send SMS to account owner for Event updates 
+* Sorting for Events 
+* Implemented Database for To Do  and added priority
+* Know more about Birthday Dates 
+
 
